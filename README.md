@@ -1,6 +1,6 @@
 # 🔎 Day 23 — AI with Web Search Tool (DuckDuckGo)
 
-Part of my **100-Day AI Engineering Bootcamp** (Day 23/100) — building one AI project a day to become job-ready.
+Part of my **100-Day AI Engineering Bootcamp** Day 23 of building one AI project a day to become job-ready.
 
 ## 🤔 The Problem I Set Out to Solve
 
@@ -32,7 +32,7 @@ The tool call failed (again — these things are flaky), so my fallback kicked i
 
 > *"The 2026 FIFA World Cup has not occurred yet according to my knowledge cutoff... I cannot predict or confirm the outcome."*
 
-Sounds reasonable. It's wrong. Today's date is June 2026 — the tournament is happening *right now*. The model wasn't lying — it was reasoning correctly from data that's simply stale, and presenting that stale reasoning as current fact.
+Sounds reasonable. It's wrong. Today's date is 28 June 2026 — the tournament is happening *right now*. The model wasn't lying — it was reasoning correctly from data that's simply stale, and presenting that stale reasoning as current fact.
 
 So I went back in and rewrote the fallback to explicitly tell the model: *"Live search failed. You do not have current information. Don't assume your training data is still accurate."*
 
@@ -57,7 +57,7 @@ Result, second attempt: the model said it couldn't confirm the *result* and to c
 ## 🚀 How to Run
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/PrashikSawant/AI-with-Web-Search-Tool
 cd Day23-WebSearchTool
 python -m venv venv
 .\venv\Scripts\activate
@@ -81,4 +81,4 @@ streamlit run app.py
 
 ## 👤 About Me
 
-I'm Prashik, building one AI project a day for 100 days to become a job-ready AI Engineer. Follow my journey on [LinkedIn](#) and [GitHub](#).
+I'm Prashik, building one AI project a day for 100 days to become a job-ready AI Engineer. Follow my journey on [LinkedIn](https://www.linkedin.com/in/prashik-sawant-ds)
